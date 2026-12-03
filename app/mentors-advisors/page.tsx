@@ -21,7 +21,14 @@ export default function Mentors() {
   <div className="wrap mentor-grid">
 
     {/* Reserved space for Prof. Venkatesh Raikar's photograph */}
-    <div className="mentor-photo" aria-hidden="true"></div>
+    <Image
+  className="mentor-photo"
+  src="/mentor-venkatesh-raikar.png"
+  alt="Prof. Venkatesh A. Raikar"
+  width={1190}
+  height={1322}
+  style={{ objectPosition: "50% 0%" }}
+/>
 
     <div className="prose">
             <h2>Prof. Venkatesh A. Raikar</h2>
