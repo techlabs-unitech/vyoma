@@ -16,6 +16,160 @@ export default function Mentors() {
           <p className="body">Her mentorship will be a valuable strength as VYOMA continues its journey of Learning Beyond Boundaries.</p>
         </div>
       </div></section>
+      
+      <section id="venkatesh-raikar" className="section">
+  <div className="wrap mentor-grid">
+
+    {/* Reserved space for Prof. Venkatesh Raikar's photograph */}
+    <div className="mentor-photo" aria-hidden="true"></div>
+
+    <div className="prose">
+            <h2>Prof. Venkatesh A. Raikar</h2>
+
+            <p className="sub">
+              Member – Advisory Board &amp; Senior Academic Advisor
+            </p>
+
+            <p className="body">
+              <strong>Vyoma Eduventures</strong>
+            </p>
+
+            <p className="body">
+              Prof. Venkatesh A. Raikar is an accomplished academician and
+              higher education leader with nearly four decades of experience
+              in the education sector. Over the course of his distinguished
+              career, he has held several senior academic and institutional
+              leadership positions across reputed higher education
+              institutions in India.
+            </p>
+
+            <p className="body">
+              His professional journey reflects a longstanding association
+              with academic leadership, institutional administration and
+              the advancement of higher education.
+            </p>
+
+            <h3>Distinguished Leadership Positions</h3>
+
+            <ul className="body">
+              <li>
+                Senior Professor and Advisor – MVJ College of Engineering,
+                Bengaluru.
+              </li>
+              <li>
+                Vice-Chancellor – Sanjay Ghodawat University, Kolhapur,
+                Maharashtra.
+              </li>
+              <li>
+                Director – Sanjay Ghodawat Group of Institutions,
+                Kolhapur, Maharashtra.
+              </li>
+              <li>
+                Principal – Government Engineering College, Karwar,
+                Karnataka.
+              </li>
+              <li>
+                Principal – KIT’s College of Engineering, Kolhapur,
+                Maharashtra.
+              </li>
+              <li>
+                Director, Internal Quality Assurance Cell (IQAC) –
+                KLE Technological University, Hubballi, Karnataka.
+              </li>
+              <li>
+                Professor – KLE Technological University, Hubballi,
+                Karnataka.
+              </li>
+              <li>
+                Professor, Assistant Professor and Lecturer –
+                B.V.B. College of Engineering and Technology,
+                Hubballi, Karnataka.
+              </li>
+            </ul>
+
+            <h3>Educational Qualifications</h3>
+
+            <ul className="body">
+              <li>
+                Ph.D. in Mechanical Engineering – Kuvempu University, 2003.
+              </li>
+              <li>
+                M.Tech. in Design and Production Engineering –
+                Kakatiya University, 1989.
+              </li>
+              <li>
+                B.E. in Industrial and Production Engineering –
+                University of Mysore, 1986.
+              </li>
+            </ul>
+
+            <h3>Awards &amp; Recognitions</h3>
+
+            <p className="body">
+              His contributions to education and institutional leadership
+              have been recognised through several honours, including:
+            </p>
+
+            <ul className="body">
+              <li>
+                Most Promising Influential Educational Leader of the Year –
+                2019, Silicon India.
+              </li>
+              <li>
+                100 Best Directors of the Nation – 2016,
+                World Education Congress.
+              </li>
+              <li>
+                Outstanding Professor Award – 2022,
+                IEOM India Awards, NIT Warangal.
+              </li>
+              <li>
+                Best Principal Award – 2016, Global Leaders Foundation.
+              </li>
+              <li>
+                Exceptional Performance Award in Technical Communication –
+                2015, IIT Bombay, under the National Mission on Education
+                through ICT.
+              </li>
+              <li>
+                Daivadnya Ratna Award – 2020, Daivadnya Samaj.
+              </li>
+              <li>
+                Best Educational Administrator Award – 2011,
+                Growers Club, Karwar.
+              </li>
+              <li>
+                Best Principal Award – 2007,
+                Shivaji University, Kolhapur.
+              </li>
+            </ul>
+
+            <h3>Association with Vyoma Eduventures</h3>
+
+            <p className="body">
+              As a Member of the Advisory Board and Senior Academic Advisor,
+              Prof. Venkatesh A. Raikar is associated with Vyoma Eduventures,
+              bringing the perspective of an experienced higher education
+              leader to the organisation.
+            </p>
+
+            <p className="body">
+              His association strengthens Vyoma’s commitment to academic
+              credibility, institutional relationships and the creation of
+              meaningful educational opportunities.
+            </p>
+
+            <p className="body">
+              <strong>Vyoma Eduventures</strong>
+            </p>
+
+            <p className="body">
+              Learning Beyond Boundaries.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <Block alt>
         <div className="grid">{["Academic Leadership", "Subject & Learning Experts", "Industry & HR Professionals", "Strategic Advisors"].map(t => (
           <article key={t} className="card"><h3>{t}</h3><p>Profiles will appear here once each expert has given consent and details are verified.</p></article>
