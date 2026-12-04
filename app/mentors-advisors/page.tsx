@@ -18,7 +18,7 @@ export default function Mentors() {
       </div></section>
       
       <section id="venkatesh-raikar" className="section">
-  <div className="wrap mentor-grid">
+  <div className="wrap mentor-grid mentor-grid-reverse">
 
     {/* Reserved space for Prof. Venkatesh Raikar's photograph */}
     <Image
