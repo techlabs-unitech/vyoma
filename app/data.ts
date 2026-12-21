@@ -5,6 +5,7 @@ export const SOCIAL = [
   ["Instagram", "https://www.instagram.com/vyoma_eduventures"],
   ["Facebook", "https://www.facebook.com/profile.php?id=61596781564322"],
   ["X", "https://x.com/Vyoma_Edu"],
+  ["LinkedIn", "https://www.linkedin.com/company/vyoma-eduventures"],
 ];
 
 export const services = [
