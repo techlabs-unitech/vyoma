@@ -1,5 +1,12 @@
 export const SITE_URL = "https://www.vyomaeduventures.com";
 
+export const SOCIAL = [
+  ["YouTube", "https://www.youtube.com/@vyoma-Eduventures"],
+  ["Instagram", "https://www.instagram.com/vyoma_eduventures"],
+  ["Facebook", "https://www.facebook.com/profile.php?id=61596781564322"],
+  ["X", "https://x.com/Vyoma_Edu"],
+];
+
 export const services = [
   { id: "academic-partnerships", title: "Academic Partnerships", short: "Collaborations with schools, colleges, universities and learning partners to expand academic and skills-based opportunities.",
     purpose: "Vyoma partners with schools, colleges, universities and other educational institutions to strengthen academic delivery, enhance student outcomes and create industry-relevant learning opportunities. Our services include academic programme development, student enrichment, faculty development, admissions and digital marketing support, and institutional consulting.",

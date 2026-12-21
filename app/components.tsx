@@ -3,6 +3,8 @@ import Image from "next/image";
 import ThemeToggle from "./ThemeToggle";
 import { NavLinks, MobileMenu } from "./Nav";
 import { CONTACT } from "./enquiry-options";
+import { SOCIAL } from "./data";
+import { Icon } from "./Icons";
 
 export const nav = [["Home","/"],["About Us","/about"],["Services","/services"],["Learning Connect","/learning-connect"],["Talent Connect","/talent-connect"],["Mentors & Advisors","/mentors-advisors"],["Partnerships","/partnerships"],["Contact","/contact"]];
 
@@ -23,7 +25,7 @@ export function Header() {
 export function Footer() {
   return (
     <footer className="footer"><div className="wrap foot">
-      <div><strong>Vyoma Eduventures LLP</strong><br />Learning Beyond Boundaries<br /><a href={`tel:${CONTACT.phoneTel}`}>{CONTACT.phoneDisplay}</a> · <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></div>
+      <div><strong>Vyoma Eduventures LLP</strong><br />Learning Beyond Boundaries<br /><a href={`tel:${CONTACT.phoneTel}`}>{CONTACT.phoneDisplay}</a> · <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a><nav aria-label="Social media" className="social">{SOCIAL.map(([l,h]) => <a key={h} href={h} target="_blank" rel="noopener noreferrer" aria-label={`Vyoma on ${l}`} title={l}><Icon name={l.toLowerCase()} size={22} /></a>)}</nav></div>
       <nav aria-label="Footer">{[...nav, ["Privacy Policy", "/privacy"]].map(([l,h]) => <Link key={h} href={h}>{l}</Link>)}</nav>
     </div></footer>
   );
