@@ -1,4 +1,4 @@
-export const SITE_URL = "https://www.vyomaeduventures.com";
+export const SITE_URL = "https://vyomaeduventures.com";
 
 export const SOCIAL = [
   ["YouTube", "https://www.youtube.com/@vyoma-Eduventures"],
