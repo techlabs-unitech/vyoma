@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Block, PageHero, Note, Cta } from "../components";
-export const metadata = { title: "Our Mentors & Advisors | Guiding Vyoma Eduventures LLP", description: "Meet the experienced mentors and advisors guiding Vyoma on its journey of Learning Beyond Boundaries for every learner.", alternates: { canonical: "/mentors-advisors" } };
+export const metadata = { title: "Our Mentors & Advisors | Guiding Vyoma Eduventures LLP", description: "Meet the experienced mentors and advisors guiding Vyoma on its journey of Learning Beyond Boundaries for every learner.", alternates: { canonical: "/mentors-advisors", languages: { "en-IN": "/mentors-advisors", "x-default": "/mentors-advisors" } } };
 export default function Mentors() {
   return (
     <main>

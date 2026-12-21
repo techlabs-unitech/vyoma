@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Block, PageHero, List, Note } from "../components";
 import Link from "next/link";
-export const metadata = { title: "Talent Connect | Student Skills & Projects Directory | Vyoma", description: "A proposed pilot directory showcasing student skills and projects to verified institutions and approved talent seekers.", alternates: { canonical: "/talent-connect" } };
+export const metadata = { title: "Talent Connect | Student Skills & Projects Directory | Vyoma", description: "A proposed pilot directory showcasing student skills and projects to verified institutions and approved talent seekers.", alternates: { canonical: "/talent-connect", languages: { "en-IN": "/talent-connect", "x-default": "/talent-connect" } } };
 export default function TalentConnect() {
   return (
     <main>

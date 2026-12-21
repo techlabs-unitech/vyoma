@@ -1,6 +1,6 @@
 import { Block, PageHero, List } from "../components";
 import { CONTACT } from "../enquiry-options";
-export const metadata = { title: "Privacy Policy | How Vyoma Eduventures Uses Your Details", description: "How Vyoma Eduventures LLP collects, uses and protects the details you share with us when you send an enquiry or contact us.", alternates: { canonical: "/privacy" } };
+export const metadata = { title: "Privacy Policy | How Vyoma Eduventures Uses Your Details", description: "How Vyoma Eduventures LLP collects, uses and protects the details you share with us when you send an enquiry or contact us.", alternates: { canonical: "/privacy", languages: { "en-IN": "/privacy", "x-default": "/privacy" } } };
 export default function Privacy() {
   return (
     <main>

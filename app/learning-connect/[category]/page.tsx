@@ -7,7 +7,7 @@ export const dynamicParams = false;
 export function generateStaticParams() { return categories.map(c => ({ category: c.slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ category: string }> }) {
   const c = getCategory((await params).category);
-  return c ? { title: `${c.title} | Learning Connect | Vyoma`, description: c.intro, alternates: { canonical: `/learning-connect/${c.slug}` } } : {};
+  return c ? { title: `${c.title} | Learning Connect | Vyoma`, description: c.intro, alternates: { canonical: `/learning-connect/${c.slug}`, languages: { "en-IN": `/learning-connect/${c.slug}`, "x-default": `/learning-connect/${c.slug}` } } } : {};
 }
 
 export default async function CategoryPage({ params }: { params: Promise<{ category: string }> }) {

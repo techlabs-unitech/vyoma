@@ -6,7 +6,7 @@ import { getCategory, getCourse, enquiryHref, type Course } from "../../../cours
 export async function generateMetadata({ params }: { params: Promise<{ category: string; course: string }> }) {
   const { category, course } = await params;
   const c = getCourse(category, course);
-  return c ? { title: `${c.title} | Vyoma`, description: c.summary, alternates: { canonical: `/learning-connect/${category}/${course}` } } : {};
+  return c ? { title: `${c.title} | Vyoma`, description: c.summary, alternates: { canonical: `/learning-connect/${category}/${course}`, languages: { "en-IN": `/learning-connect/${category}/${course}`, "x-default": `/learning-connect/${category}/${course}` } } } : {};
 }
 
 const TBC = <span className="tbc">To be confirmed</span>;

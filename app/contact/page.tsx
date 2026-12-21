@@ -2,7 +2,7 @@ import { EnquiryForm } from "../components";
 import { Icon } from "../Icons";
 import { CounsellingIllustration } from "../Illustrations";
 import { CONTACT } from "../enquiry-options";
-export const metadata = { title: "Contact Vyoma Eduventures | Enquiry, Phone, Email, WhatsApp", description: "Contact Vyoma by enquiry form, phone, email or WhatsApp. Our team will help students, parents and institutions get started.", alternates: { canonical: "/contact" } };
+export const metadata = { title: "Contact Vyoma Eduventures | Enquiry, Phone, Email, WhatsApp", description: "Contact Vyoma by enquiry form, phone, email or WhatsApp. Our team will help students, parents and institutions get started.", alternates: { canonical: "/contact", languages: { "en-IN": "/contact", "x-default": "/contact" } } };
 
 const help = [
   ["cap", "Students and Parents", "Academic programmes, professional qualifications, competitive examination preparation and skill development."],

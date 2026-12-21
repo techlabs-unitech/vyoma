@@ -19,7 +19,7 @@ const themeScript = `try{var t=localStorage.getItem("theme");if(!t){t=matchMedia
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${sora.variable} ${serif.variable}`}>
+    <html lang="en-IN" suppressHydrationWarning className={`${sora.variable} ${serif.variable}`}>
       <head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head>
       <body><Header />{children}<Footer /></body>
     </html>

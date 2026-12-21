@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import Image from "next/image";
 import { Cta, PageHero } from "../components";
-export const metadata = { title: "About Vyoma Eduventures | Our Vision, Mission and Founder", description: "Learn about Vyoma: the meaning of our name, the philosophy behind our logo, our vision, our mission and our founder.", alternates: { canonical: "/about" } };
+export const metadata = { title: "About Vyoma Eduventures | Our Vision, Mission and Founder", description: "Learn about Vyoma: the meaning of our name, the philosophy behind our logo, our vision, our mission and our founder.", alternates: { canonical: "/about", languages: { "en-IN": "/about", "x-default": "/about" } } };
 
 function Section({ id, title, sub, alt, children }: { id?: string; title: string; sub?: string; alt?: boolean; children: React.ReactNode }) {
   return <section id={id} className={`section prose ${alt ? "alt" : ""}`}><div className="wrap narrow"><h2>{title}</h2>{sub && <p className="sub">{sub}</p>}{children}</div></section>;

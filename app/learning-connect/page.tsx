@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Block, PageHero, List, Note } from "../components";
 import { Icon } from "../Icons";
 import { PathwayIllustration, LiveClassIllustration, CounsellingIllustration, type PathwayKind } from "../Illustrations";
-export const metadata = { title: "Learning Connect | Courses, Pathways and Skills | Vyoma", description: "Explore learning pathways with Vyoma, from school education to higher studies, professional qualifications and career skills.", alternates: { canonical: "/learning-connect" } };
+export const metadata = { title: "Learning Connect | Courses, Pathways and Skills | Vyoma", description: "Explore learning pathways with Vyoma, from school education to higher studies, professional qualifications and career skills.", alternates: { canonical: "/learning-connect", languages: { "en-IN": "/learning-connect", "x-default": "/learning-connect" } } };
 
 type Pathway = { kind: PathwayKind; slug: string; badge?: string; title: string; subtitle: string; text?: string; items?: string[]; extra?: string; cta?: string };
 const pathways: Pathway[] = [
