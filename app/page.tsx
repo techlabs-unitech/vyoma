@@ -4,6 +4,8 @@ import { services } from "./data";
 import { Block, EnquiryForm, Note } from "./components";
 import { Icon } from "./Icons";
 
+export const metadata = { alternates: { canonical: "/" } };
+
 const audienceIcons = ["building", "cap", "building", "briefcase", "bulb"];
 const serviceIcons = ["handshake", "book", "shield", "rocket", "chart", "users", "building"];
 const serviceVisuals: Record<string, {

@@ -4,7 +4,7 @@ import { services } from "../data";
 import { PathwayIllustration, type PathwayKind } from "../Illustrations";
 import { PageHero, List, Note } from "../components";
 import { Icon } from "../Icons";
-export const metadata = { title: "Services | Vyoma", description: "Vyoma offers integrated education, learning and development solutions: academic partnerships, learning pathways, emerging skills, faculty development and institutional consulting." };
+export const metadata = { title: "Education Services | Academic Partnerships & Skills | Vyoma", description: "Academic partnerships, learning pathways, AI and cybersecurity skills, faculty development and institutional consulting.", alternates: { canonical: "/services" } };
 const featured = [
   { id: "academic-partnerships", title: "Academic Partnerships", line: "Collaborate, co-create, co-deliver", img: "academic-partnerships", icon: "handshake", alt: "Faculty and students collaborating around a laptop" },
   { id: "ai-cybersecurity", title: "AI & Cybersecurity Programmes", line: "Build future-ready skills", img: "ai-cybersecurity", icon: "shield", alt: "A student working on a laptop with AI and security icons" },
