@@ -1,9 +1,6 @@
 import { PageHero, Block } from "../components";
 import AcademicEnquiryForm from "../AcademicEnquiryForm";
-export const metadata = {
-  title: "Academic Partnership Enquiry | Vyoma",
-  description: "Schools, colleges and universities: share your collaboration requirements with Vyoma and our team will connect with you to explore suitable academic partnerships.",
-};
+export const metadata = { title: "Academic Partnership Enquiry | Colleges & Schools | Vyoma", description: "Schools, colleges and universities: share your collaboration needs with Vyoma and our team will connect with you shortly.", alternates: { canonical: "/academic-partnership-enquiry" } };
 export default function AcademicPartnershipEnquiry() {
   return (
     <main>

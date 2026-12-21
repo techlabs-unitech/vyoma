@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "../Icons";
 import { Block, PageHero, List, Note, Cta } from "../components";
-export const metadata = { title: "Partnerships | Vyoma", description: "Partner with Vyoma: schools, colleges, universities, trainers, employers and technology partners collaborating to expand meaningful learning." };
+export const metadata = { title: "Partnerships | Collaborate with Vyoma Eduventures LLP", description: "Schools, colleges, universities, trainers, employers and technology partners: collaborate with Vyoma to expand learning.", alternates: { canonical: "/partnerships" } };
 export default function Partnerships() {
   return (
     <main>

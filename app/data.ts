@@ -1,3 +1,5 @@
+export const SITE_URL = "https://www.vyomaeduventures.com";
+
 export const services = [
   { id: "academic-partnerships", title: "Academic Partnerships", short: "Collaborations with schools, colleges, universities and learning partners to expand academic and skills-based opportunities.",
     purpose: "Vyoma partners with schools, colleges, universities and other educational institutions to strengthen academic delivery, enhance student outcomes and create industry-relevant learning opportunities. Our services include academic programme development, student enrichment, faculty development, admissions and digital marketing support, and institutional consulting.",

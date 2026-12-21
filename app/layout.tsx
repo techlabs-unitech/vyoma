@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import { Sora, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 import { Header, Footer } from "./components";
+import { SITE_URL } from "./data";
 
 const sora = Sora({ subsets: ["latin"], variable: "--font-sans" });
 const serif = Source_Serif_4({ subsets: ["latin"], variable: "--font-serif" });
 
 export const metadata: Metadata = {
-  title: "Vyoma | Learning Beyond Boundaries",
+  metadataBase: new URL(SITE_URL),
+  title: "Vyoma Eduventures | Learning, Skills & Partnerships",
   description:
-    "Vyoma connects learners, institutions, educators and industry through meaningful learning, practical skills and education partnerships.",
+    "Vyoma connects learners, institutions, educators and industry through practical skills and education partnerships. Enquire today.",
 };
 
 // Sets the theme before first paint (saved choice, else system preference) to avoid a flash.
