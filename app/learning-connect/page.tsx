@@ -42,7 +42,7 @@ export default function LearningConnect() {
   lead="Find learning options in one clear, organised place, whether you are a student or a parent."
   image={{
     src: "/images/home-learning.jpg",
-    alt: "Students exploring learning opportunities",
+    alt: "Students and a young mentor learning together around a laptop",
     position: "center",
   }}
 />

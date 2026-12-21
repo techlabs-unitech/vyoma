@@ -16,7 +16,7 @@ const pathwayPhotos: Record<
 > = {
   school: {
     src: "/images/visuals/school.png",
-    alt: "Students learning in a classroom",
+    alt: "Schoolchildren and a teacher working in a maths lab",
   },
   puc: {
     src: "/images/visuals/puc.png",
@@ -24,23 +24,23 @@ const pathwayPhotos: Record<
   },
   ug: {
     src: "/images/visuals/ug.png",
-    alt: "University students in an academic environment",
+    alt: "University students studying together on a campus lawn",
   },
   pro: {
     src: "/images/visuals/pro.png",
-    alt: "Professional education and accounting studies",
+    alt: "A student studying accounting with a spreadsheet on a laptop",
   },
   exam: {
     src: "/images/visuals/exam.png",
-    alt: "Students preparing for competitive examinations",
+    alt: "Students studying with stacks of books in a library for competitive exams",
   },
   tech: {
     src: "/images/visuals/tech.png",
-    alt: "Students learning programming and technology",
+    alt: "Students working on coding and robotics in a computer lab",
   },
   voc: {
     src: "/images/visuals/voc.png",
-    alt: "Students developing practical vocational skills",
+    alt: "Students learning hands-on skills such as photography and electronics",
   },
 };
 
@@ -90,7 +90,7 @@ export function CounsellingIllustration() {
   return (
     <Photo
       src="/images/visuals/counselling.png"
-      alt="Educational counsellor discussing learning opportunities"
+      alt="An education counsellor discussing learning options with students"
     />
   );
 }

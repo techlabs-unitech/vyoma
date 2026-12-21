@@ -18,7 +18,7 @@ export const services = [
     categories: [
       { title: "Science & Mathematics", image: "science-mathematics", alt: "Students working together on a science and robotics project", items: ["Science and Mathematics"] },
       { title: "Commerce & Professional Courses", image: "commerce-professional", alt: "A trainer presenting financial charts to a class", items: ["Commerce and Accountancy", "CA Foundation (priority programme)", "ACCA (priority programme)", "Company Secretary (CS)", "Cost and Management Accountancy (CMA)"] },
-      { title: "Competitive Examination Preparation", image: "competitive-exams", alt: "Students preparing together for entrance examinations", items: ["IIT Foundation Programmes", "IIT-JEE Preparation", "NEET Preparation", "NDA Entrance Exam Preparation"] },
+      { title: "Competitive Examination Preparation", image: "competitive-exams", alt: "A teacher guiding students preparing for entrance examinations", items: ["IIT Foundation Programmes", "IIT-JEE Preparation", "NEET Preparation", "NDA Entrance Exam Preparation"] },
       { title: "Online & Offline Learning", image: "online-offline", alt: "A student learning on a laptop", items: ["Online and Offline Learning Options", "Assessments, Solutions and Guided Doubt Resolution", "Student Performance Tracking"] },
     ],
     cta: "Enquire About Programmes", note: "Programme availability, eligible classes, teaching partners, fees, schedules and delivery modes will be confirmed course-wise. Listing a programme here does not mean it is already operational; programmes are open for admission only once confirmed. Photographs are illustrative." },

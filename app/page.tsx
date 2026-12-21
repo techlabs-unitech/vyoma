@@ -10,34 +10,42 @@ const audienceIcons = ["building", "cap", "building", "briefcase", "bulb"];
 const serviceIcons = ["handshake", "book", "shield", "rocket", "chart", "users", "building"];
 const serviceVisuals: Record<string, {
   src: string;
+  alt: string;
   position: string;
 }> = {
   "academic-partnerships": {
     src: "/images/services/academic-partnerships.jpg",
+    alt: "A teacher and students collaborating around a laptop",
     position: "center",
   },
   "learning-pathways": {
     src: "/images/pathways/online-offline.jpg",
+    alt: "A student learning on a laptop",
     position: "center",
   },
   "ai-cybersecurity": {
     src: "/images/services/ai-cybersecurity.jpg",
+    alt: "A student working on a laptop with AI and cybersecurity icons",
     position: "center",
   },
   "skillpreneur-academy": {
     src: "/images/services/skillpreneur-academy.jpg",
+    alt: "Students building a robotics project",
     position: "34% center",
   },
   "institutional-consulting": {
     src: "/images/about/mentorship-and-growth.jpg",
+    alt: "Students and young professionals in a collaborative discussion",
     position: "center",
   },
   faculty: {
     src: "/images/services/faculty-development.jpg",
+    alt: "A trainer presenting to a group of educators",
     position: "68% center",
   },
   "education-investment": {
     src: "/images/services/education-investment.jpg",
+    alt: "A modern university campus with blueprints and a laptop showing a campus masterplan",
     position: "center",
   },
 };
@@ -99,7 +107,7 @@ export default function Home() {
         <div className="home-card-image">
           <Image
             src={serviceVisuals[s.id].src}
-            alt=""
+            alt={serviceVisuals[s.id].alt}
             fill
             sizes="(max-width: 620px) 100vw, (max-width: 1000px) 50vw, 33vw"
             style={{
@@ -149,7 +157,11 @@ export default function Home() {
               "/images/services/skillpreneur-academy.jpg",
               "/images/services/academic-partnerships.jpg",
             ][i]}
-            alt=""
+            alt={[
+              "A student learning on a laptop",
+              "Students building a robotics project",
+              "A teacher and students collaborating around a laptop",
+            ][i]}
             fill
             sizes="(max-width: 620px) 100vw, (max-width: 1000px) 50vw, 33vw"
             style={{

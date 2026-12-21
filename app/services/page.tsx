@@ -14,7 +14,7 @@ const featured = [
 const photos: Record<string, { src: string; alt: string }> = {
   "institutional-consulting": {
   src: "/images/about/mentorship-and-growth.jpg",
-  alt: "Education professionals discussing institutional development",
+  alt: "Students and young professionals in a collaborative discussion",
 },
   "academic-partnerships": { src: "/images/services/academic-partnerships.jpg", alt: "Faculty and students collaborating around a laptop" },
   "ai-cybersecurity": { src: "/images/services/ai-cybersecurity.jpg", alt: "A student working on a laptop with AI and security icons" },

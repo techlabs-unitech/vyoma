@@ -22,7 +22,7 @@ export default function Partnerships() {
           <p className="body">Share your idea and we will respond with next steps.</p>
           <Link className="btn solid" href="/contact">Discuss a Partnership</Link>
         </div>
-        <div className="split-art"><Image src="/images/about/mentorship-and-growth.jpg" alt="Education professionals in a collaborative discussion" fill sizes="(max-width: 860px) 100vw, 40vw" style={{ objectPosition: "50% 30%" }} /></div>
+        <div className="split-art"><Image src="/images/about/mentorship-and-growth.jpg" alt="Students and young professionals in a collaborative discussion" fill sizes="(max-width: 860px) 100vw, 40vw" style={{ objectPosition: "50% 30%" }} /></div>
       </div></section>
     </main>
   );
