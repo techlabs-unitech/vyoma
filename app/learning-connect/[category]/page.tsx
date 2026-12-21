@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero, Note } from "../../components";
 import { categories, coursesIn, getCategory, enquiryHref } from "../../courses";
+import { Breadcrumbs } from "../../Schema";
 
 export const dynamicParams = false;
 export function generateStaticParams() { return categories.map(c => ({ category: c.slug })); }
@@ -18,6 +19,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
 
   return (
     <main>
+      <Breadcrumbs trail={[["Learning Connect", "/learning-connect"], [cat.title, `/learning-connect/${cat.slug}`]]} />
       <PageHero title={cat.title} lead={cat.subtitle} />
       <section className="section"><div className="wrap">
         <nav className="crumbs" aria-label="Breadcrumb"><Link href="/learning-connect">Learning Connect</Link><span aria-hidden="true">/</span><span aria-current="page">{cat.title}</span></nav>

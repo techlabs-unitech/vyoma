@@ -3,6 +3,7 @@ import { Sora, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 import { Header, Footer } from "./components";
 import { SITE_URL } from "./data";
+import { Schema, organization } from "./Schema";
 
 const sora = Sora({ subsets: ["latin"], variable: "--font-sans" });
 const serif = Source_Serif_4({ subsets: ["latin"], variable: "--font-serif" });
@@ -21,7 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-IN" suppressHydrationWarning className={`${sora.variable} ${serif.variable}`}>
       <head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head>
-      <body><Header />{children}<Footer /></body>
+      <body><Schema data={organization} /><Header />{children}<Footer /></body>
     </html>
   );
 }

@@ -1,9 +1,11 @@
 import Image from "next/image";
 import { Block, PageHero, Note, Cta } from "../components";
+import { Breadcrumbs } from "../Schema";
 export const metadata = { title: "Our Mentors & Advisors | Guiding Vyoma Eduventures LLP", description: "Meet the experienced mentors and advisors guiding Vyoma on its journey of Learning Beyond Boundaries for every learner.", alternates: { canonical: "/mentors-advisors", languages: { "en-IN": "/mentors-advisors", "x-default": "/mentors-advisors" } } };
 export default function Mentors() {
   return (
     <main>
+      <Breadcrumbs trail={[["Our Mentors & Advisors", "/mentors-advisors"]]} />
       <PageHero title="Our Mentors & Advisors" lead="Experts who share Vyoma's educational purpose." />
       <section id="radha-padmanabhan" className="section"><div className="wrap mentor-grid">
         <Image className="mentor-photo" src="/mentor-radha-padmanabhan.jpg" alt="Smt. Dr. Radha Padmanabhan, Mentor – VYOMA" width={1280} height={853} priority />

@@ -1,10 +1,12 @@
 import Image from "next/image";
 import { Block, PageHero, List, Note } from "../components";
 import Link from "next/link";
+import { Breadcrumbs } from "../Schema";
 export const metadata = { title: "Talent Connect | Student Skills & Projects Directory | Vyoma", description: "A proposed pilot directory showcasing student skills and projects to verified institutions and approved talent seekers.", alternates: { canonical: "/talent-connect", languages: { "en-IN": "/talent-connect", "x-default": "/talent-connect" } } };
 export default function TalentConnect() {
   return (
     <main>
+      <Breadcrumbs trail={[["Talent Connect", "/talent-connect"]]} />
       <PageHero title="Talent Connect" lead="A proposed pilot talent directory for school, college and university students." image={{ src: "/images/services/skillpreneur-academy.jpg", alt: "Students working together on a hands-on practical project" }} />
       
 <section className="section">

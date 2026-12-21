@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Block, PageHero, List, Note } from "../components";
 import { Icon } from "../Icons";
 import { PathwayIllustration, LiveClassIllustration, CounsellingIllustration, type PathwayKind } from "../Illustrations";
+import { Breadcrumbs } from "../Schema";
 export const metadata = { title: "Learning Connect | Courses, Pathways and Skills | Vyoma", description: "Explore learning pathways with Vyoma, from school education to higher studies, professional qualifications and career skills.", alternates: { canonical: "/learning-connect", languages: { "en-IN": "/learning-connect", "x-default": "/learning-connect" } } };
 
 type Pathway = { kind: PathwayKind; slug: string; badge?: string; title: string; subtitle: string; text?: string; items?: string[]; extra?: string; cta?: string };
@@ -37,6 +38,7 @@ const features = [
 export default function LearningConnect() {
   return (
     <main>
+      <Breadcrumbs trail={[["Learning Connect", "/learning-connect"]]} />
       <PageHero
   title="Learning Connect"
   lead="Find learning options in one clear, organised place, whether you are a student or a parent."

@@ -2,6 +2,7 @@ import { EnquiryForm } from "../components";
 import { Icon } from "../Icons";
 import { CounsellingIllustration } from "../Illustrations";
 import { CONTACT } from "../enquiry-options";
+import { Breadcrumbs } from "../Schema";
 export const metadata = { title: "Contact Vyoma Eduventures | Enquiry, Phone, Email, WhatsApp", description: "Contact Vyoma by enquiry form, phone, email or WhatsApp. Our team will help students, parents and institutions get started.", alternates: { canonical: "/contact", languages: { "en-IN": "/contact", "x-default": "/contact" } } };
 
 const help = [
@@ -16,6 +17,7 @@ export default async function Contact({ searchParams }: { searchParams: Promise<
   const { interest, course } = await searchParams;
   return (
     <main>
+      <Breadcrumbs trail={[["Contact", "/contact"]]} />
       <section className="page-hero contact-hero"><div className="wrap hero-split">
         <div>
           <h1>Contact Vyoma</h1>

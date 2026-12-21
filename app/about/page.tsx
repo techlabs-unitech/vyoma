@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import Image from "next/image";
 import { Cta, PageHero } from "../components";
+import { Breadcrumbs } from "../Schema";
 export const metadata = { title: "About Vyoma Eduventures | Our Vision, Mission and Founder", description: "Learn about Vyoma: the meaning of our name, the philosophy behind our logo, our vision, our mission and our founder.", alternates: { canonical: "/about", languages: { "en-IN": "/about", "x-default": "/about" } } };
 
 function Section({ id, title, sub, alt, children }: { id?: string; title: string; sub?: string; alt?: boolean; children: React.ReactNode }) {
@@ -14,6 +15,7 @@ export default function About() {
   const hasPhoto = fs.existsSync(path.join(process.cwd(), "public", "founder.jpg"));
   return (
     <main>
+      <Breadcrumbs trail={[["About Us", "/about"]]} />
       <PageHero title="About Us" lead="Learning Beyond Boundaries." />
 
       <section className="section about-collage-sec" aria-label="Learning, mentorship and possibility"><div className="wrap">

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero, Note } from "../../../components";
 import { getCategory, getCourse, enquiryHref, type Course } from "../../../courses";
+import { Breadcrumbs } from "../../../Schema";
 
 export async function generateMetadata({ params }: { params: Promise<{ category: string; course: string }> }) {
   const { category, course } = await params;
@@ -38,6 +39,7 @@ export default async function CoursePage({ params }: { params: Promise<{ categor
   if (!cat || !c) notFound();
   return (
     <main>
+      <Breadcrumbs trail={[["Learning Connect", "/learning-connect"], [cat.title, `/learning-connect/${cat.slug}`], [c.title, `/learning-connect/${cat.slug}/${c.slug}`]]} />
       <PageHero title={c.title} lead={cat.title} />
       <section className="section"><div className="wrap narrow">
         <nav className="crumbs" aria-label="Breadcrumb">

@@ -2,10 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "../Icons";
 import { Block, PageHero, List, Note, Cta } from "../components";
+import { Breadcrumbs } from "../Schema";
 export const metadata = { title: "Partnerships | Collaborate with Vyoma Eduventures LLP", description: "Schools, colleges, universities, trainers, employers and technology partners: collaborate with Vyoma to expand learning.", alternates: { canonical: "/partnerships", languages: { "en-IN": "/partnerships", "x-default": "/partnerships" } } };
 export default function Partnerships() {
   return (
     <main>
+      <Breadcrumbs trail={[["Partnerships", "/partnerships"]]} />
       <PageHero title="Partnerships" lead="We welcome collaborations that expand meaningful learning, practical exposure and opportunities for learners." image={{ src: "/images/services/education-investment.jpg", alt: "A modern university campus with architectural plans and a laptop showing a campus masterplan" }} />
       <Block title="Who we partner with">
         <div className="grid">{[["Schools and colleges","building"], ["Universities","cap"], ["Academic delivery partners","handshake"], ["Trainers","users"], ["Employers","briefcase"], ["Technology partners","shield"], ["Skill-development organisations","rocket"]].map(([t, ic]) => <article key={t} className="card"><span className="help-ico"><Icon name={ic} /></span><h3>{t}</h3></article>)}</div>

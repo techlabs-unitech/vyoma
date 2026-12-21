@@ -4,6 +4,7 @@ import { services } from "../data";
 import { PathwayIllustration, type PathwayKind } from "../Illustrations";
 import { PageHero, List, Note } from "../components";
 import { Icon } from "../Icons";
+import { Breadcrumbs } from "../Schema";
 export const metadata = { title: "Education Services | Academic Partnerships & Skills | Vyoma", description: "Academic partnerships, learning pathways, AI and cybersecurity skills, faculty development and institutional consulting.", alternates: { canonical: "/services", languages: { "en-IN": "/services", "x-default": "/services" } } };
 const featured = [
   { id: "academic-partnerships", title: "Academic Partnerships", line: "Collaborate, co-create, co-deliver", img: "academic-partnerships", icon: "handshake", alt: "Faculty and students collaborating around a laptop" },
@@ -26,6 +27,7 @@ const art: PathwayKind[] = ["ug", "exam", "tech", "voc", "pro", "school", "puc"]
 export default function Services() {
   return (
     <main>
+      <Breadcrumbs trail={[["Services", "/services"]]} />
       <PageHero title="Services" long lead={[
         "Vyoma offers integrated education, learning and development solutions across the entire education ecosystem. We connect schools, colleges, universities, students, educators, industry partners and aspiring professionals through academic partnerships, diverse learning pathways, professional qualifications, emerging skills, vocational education, faculty development and institutional consulting.",
         "Spanning Science, Commerce, Arts and interdisciplinary learning, our approach brings together academic knowledge, practical skills, industry exposure and entrepreneurial opportunities to support individual growth, institutional excellence and workforce development.",

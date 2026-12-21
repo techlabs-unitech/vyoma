@@ -1,9 +1,11 @@
 import { Block, PageHero, List } from "../components";
 import { CONTACT } from "../enquiry-options";
+import { Breadcrumbs } from "../Schema";
 export const metadata = { title: "Privacy Policy | How Vyoma Eduventures Uses Your Details", description: "How Vyoma Eduventures LLP collects, uses and protects the details you share with us when you send an enquiry or contact us.", alternates: { canonical: "/privacy", languages: { "en-IN": "/privacy", "x-default": "/privacy" } } };
 export default function Privacy() {
   return (
     <main>
+      <Breadcrumbs trail={[["Privacy Policy", "/privacy"]]} />
       <PageHero title="Privacy Policy" lead="How Vyoma Eduventures LLP uses the details you share with us." />
       <Block narrow>
         <h3>What we collect</h3>
