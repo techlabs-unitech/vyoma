@@ -5,9 +5,11 @@ Pages: Home, About Us, Services, Learning Connect, Talent Connect, Mentors & Adv
 Service content lives in app/data.ts. Shared header/footer/form are in app/components.tsx.
 Dark/light toggle in header (follows system, remembers choice).
 ## Enquiry form
-POST /api/enquiry validates and emails submissions via Resend. Set in Vercel > Settings > Environment Variables
-(see .env.example): RESEND_API_KEY, ENQUIRY_TO (default Raj@vyomaeduventures.com), ENQUIRY_FROM (verified sender).
-Without RESEND_API_KEY the form shows an error instead of a false success message.
+POST /api/enquiry (contact form) and POST /api/academic-enquiry validate and email submissions via SMTP
+(Hostinger, port 465) from vyoma@unitechlabs.io to raj@vyomaeduventures.com, with Reply-To set to the
+submitter's email when provided. Set in Vercel > Settings > Environment Variables (see .env.example):
+SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS (secret, env only), CONTACT_FROM_EMAIL, CONTACT_TO_EMAIL.
+Without SMTP_PASS the form shows an error instead of a false success message. Redeploy after adding env vars.
 
 ## Before launch
 - Add the approved founder photo as public/founder.jpg (the Founder section picks it up automatically).
