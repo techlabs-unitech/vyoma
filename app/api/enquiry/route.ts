@@ -1,8 +1,8 @@
 import { NextResponse } from "next/server";
+import { sendEnquiryEmail, rateLimited, MailNotConfiguredError } from "../_lib/mail";
 import { audienceOptions, interestOptions, contactMethodOptions } from "../../enquiry-options";
 
 export const runtime = "nodejs";
-const esc = (s: string) => s.replace(/[&<>"']/g, c => (({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }) as Record<string, string>)[c]);
 const bad = (error: string, status = 400) => NextResponse.json({ ok: false, error }, { status });
 
 export async function POST(req: Request) {
@@ -17,25 +17,21 @@ export async function POST(req: Request) {
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return bad("Invalid email address.");
   if (method === "Email" && !email) return bad("Email is required when Email is the preferred contact method.");
   if (d.consent !== true) return bad("Consent is required.");
-
-  const key = process.env.RESEND_API_KEY;
-  if (!key) return bad("Enquiry delivery is not configured.", 503);
+  if (rateLimited(req)) return bad("Too many enquiries. Please try again later.", 429);
 
   const rows: [string, string][] = [["Name", name], ["Audience type", audience], ["Phone / WhatsApp", phone], ["Email", email || "Not provided"], ["Area of interest", interest], ["Preferred contact method", method], ["Message", message || "None"], ["Privacy consent", "Given"]];
-  const html = `<h2>New enquiry from the Vyoma website</h2><table cellpadding="6">${rows.map(([k, v]) => `<tr><td><b>${k}</b></td><td>${esc(v).replace(/\n/g, "<br>")}</td></tr>`).join("")}</table>`;
-  const text = rows.map(([k, v]) => `${k}: ${v}`).join("\n");
 
-  const res = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-    body: JSON.stringify({
-      from: process.env.ENQUIRY_FROM || "Vyoma Website <onboarding@resend.dev>",
-      to: [process.env.ENQUIRY_TO || "Raj@vyomaeduventures.com"],
-      reply_to: email || undefined,
-      subject: `Website enquiry: ${interest} (${audience})`,
-      html, text,
-    }),
-  });
-  if (!res.ok) return bad("Could not deliver the enquiry.", 502);
+  try {
+    await sendEnquiryEmail({
+      heading: "New enquiry from the Vyoma website",
+      subject: `Website enquiry: ${interest} (${audience}) - ${name}`,
+      rows,
+      replyTo: email || undefined,
+    });
+  } catch (err) {
+    if (err instanceof MailNotConfiguredError) return bad("Enquiry delivery is not configured.", 503);
+    console.error("Enquiry email failed:", err instanceof Error ? err.message : "unknown error");
+    return bad("Could not deliver the enquiry.", 502);
+  }
   return NextResponse.json({ ok: true });
 }
